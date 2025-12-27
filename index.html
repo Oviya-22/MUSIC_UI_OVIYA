@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Music Player</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background-color: #1e1e1e;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .music-box {
+            background-color: #2b2b2b;
+            width: 320px;
+            border-radius: 15px;
+            padding: 20px;
+            color: white;
+        }
+
+        .top {
+            text-align: center;
+        }
+
+        .cover {
+            width: 100%;
+            height: 160px;
+            background-color: #444;
+            border-radius: 10px;
+            line-height: 160px;
+            text-align: center;
+            margin-bottom: 15px;
+            color: #bbb;
+        }
+
+        .song {
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .artist {
+            font-size: 14px;
+            color: #aaa;
+        }
+
+        .bar {
+            background-color: #555;
+            height: 5px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+
+        .fill {
+            width: 55%;
+            height: 100%;
+            background-color: #00adb5;
+            border-radius: 5px;
+        }
+
+        .buttons {
+            text-align: center;
+        }
+
+        .buttons span {
+            display: inline-block;
+            margin: 0 15px;
+            padding: 10px;
+            border-radius: 50%;
+            background-color: #00adb5;
+            cursor: pointer;
+        }
+
+        .buttons span:hover {
+            background-color: #02cfd6;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="music-box">
+
+        <div class="top">
+            <div class="cover">Cover</div>
+            <div class="song">Song Name</div>
+            <div class="artist">Artist Name</div>
+        </div>
+
+        <div class="bar">
+            <div class="fill"></div>
+        </div>
+
+        <div class="buttons">
+            <span>⏮</span>
+            <span>▶</span>
+            <span>⏭</span>
+        </div>
+
+    </div>
+
+</body>
+</html>
